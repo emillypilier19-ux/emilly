@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Invitación</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+/* Pantalla sobre */
+#sobre {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+/* Invitación oculta */
+#contenido {
+  display: none;
+  padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- SOBRE -->
+<div id="sobre">
+  <h1>💌 Toca para abrir</h1>
+</div>
+
+<!-- INVITACIÓN -->
+<div id="contenido">
+  <h1>Nos casamos 💍</h1>
+  <p>Emilly & [Nombre]</p>
+  <p>Fecha: 20 de diciembre</p>
+  <p>Lugar: Santo Domingo</p>
+</div>
+
+<audio id="musica" src="musica.mp3"></audio>
+
+<script>
+document.getElementById("sobre").addEventListener("click", function() {
+  document.getElementById("sobre").style.display = "none";
+  document.getElementById("contenido").style.display = "block";
+
+  var audio = document.getElementById("musica");
+  audio.play();
+});
+</script>
+
+</body>
+</html>
